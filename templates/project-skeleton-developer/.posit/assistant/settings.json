@@ -1,0 +1,28 @@
+{
+  "skills": {
+    "paths": [
+      "~/.agents/skills",
+      "~/.posit/assistant/skills",
+      ".agents/skills",
+      ".posit/assistant/skills",
+      ".claude/skills"
+    ]
+  },
+  "permission": {
+    "edit": {
+      "data/raw/**": "deny",
+      "**/data/raw/**": "deny",
+      "review/signed.csv": "deny",
+      "**/review/signed.csv": "deny"
+    },
+    "bash": {
+      "git push*": "deny",
+      "gh pr create*": "deny",
+      "gh release*": "deny",
+      "aws s3 cp*": "deny",
+      "aws s3 sync*": "deny",
+      "aws s3 rm*": "deny",
+      "Rscript scripts/sign_review.R*": "deny"
+    }
+  }
+}

@@ -60,6 +60,8 @@ You move up **for one area of work at a time**, such as "data cleaning" or "plot
 3. For work in that area, delete or loosen `.posit/assistant/settings.json` (and `.claude/settings.json` if you'll use Claude Code). These settings cover the whole project, so put them back when you return to an area you're still learning.
 4. Read [06 — Spec-driven development](06-spec-driven-development.md) before your first big build.
 
+**After teammate mode** comes [developer mode](08-developer-mode.md), for advanced graduate students and staff. It has its own criteria.
+
 **Moving back is normal.** Do it when you start something new, or when two check-ins in a row turn up decisions you can't explain.
 
 ---

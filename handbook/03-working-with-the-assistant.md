@@ -2,7 +2,7 @@
 
 This is the practical core of the handbook: the actual moves you make, day to day, that keep you learning while you use the assistant. Every pattern here is backed by evidence — see [`reference/evidence-base.md`](../reference/evidence-base.md) for the studies.
 
-> **The frame:** you've hired a fast, knowledgeable, occasionally-wrong **consultant**. You interrogate a consultant; you don't hand the whole job to a contractor and sign off unread. The research is blunt about this: the people who paste AI output wholesale are the ones who don't learn.
+> **The frame:** you've hired a fast, knowledgeable, occasionally-wrong **consultant**. You interrogate a consultant; you don't hand the whole job to a contractor and sign off unread. The research is blunt about this: the people who paste AI output wholesale are the ones who don't learn. (Experienced members can use a [contractor-style setup](08-developer-mode.md) in areas they already know, with extra checks.)
 
 ---
 

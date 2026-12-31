@@ -39,7 +39,7 @@ Work top to bottom. None of this should take more than an afternoon or two. Ask 
 - [ ] If you'll need cloud compute, ask your supervisor to add your GitHub username to the [Compute Hub](https://rmblcomputehub.org) allowlist.
 
 ## Start your project
-- [ ] Pick your skeleton with your supervisor: [`templates/project-skeleton-tutor/`](../templates/project-skeleton-tutor/) if you're learning the area (most first-summer students), or [`templates/project-skeleton-teammate/`](../templates/project-skeleton-teammate/) if you already own it. Copy it into a new folder under `~/code/`.
+- [ ] Pick your skeleton with your supervisor: [`templates/project-skeleton-tutor/`](../templates/project-skeleton-tutor/) if you're learning the area (most first-summer students), or [`templates/project-skeleton-teammate/`](../templates/project-skeleton-teammate/) if you already own it. (Advanced graduate students and staff directing AI agents: see [developer mode](../handbook/08-developer-mode.md).) Copy it into a new folder under `~/code/`.
 - [ ] Make it a Git repo and push it to the lab org (see the Git guide, "Starting a repository").
 - [ ] Confirm your `.gitignore` is working: add a dummy big file to `output/` and check `git status` ignores it.
 - [ ] Fill in `PROJECT-BRIEF.md` with your supervisor — including the two lists at the bottom (plumbing vs. thinking).

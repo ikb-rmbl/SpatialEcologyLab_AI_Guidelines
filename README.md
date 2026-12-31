@@ -37,6 +37,12 @@ Most things in this repo are optional depending on where you are. Find yourself 
 - Start from **[`templates/project-skeleton-teammate/`](templates/project-skeleton-teammate/)** — the assistant is more direct, and set up for bigger builds.
 - Read the full handbook, including **[writing your own `AGENTS.md`](handbook/02-writing-agents-md.md)** and **[spec-driven development](handbook/06-spec-driven-development.md)**.
 
+### 🛠️ Directing AI agents that write most of the code
+*(advanced graduate students, staff, team leaders, in areas you know well)*
+
+- Start from **[`templates/project-skeleton-developer/`](templates/project-skeleton-developer/)** — the agent builds; you own the decisions, the checks, and what gets reported.
+- Read **[developer mode](handbook/08-developer-mode.md)** first. You move up to it from teammate mode, one area at a time.
+
 > Not sure which? Start with 🌱 tutor mode — it's easy to switch up later, and choosing it with your supervisor is part of the first-week check-in.
 
 ---
@@ -53,10 +59,11 @@ Most things in this repo are optional depending on where you are. Find yourself 
 | [02 — Writing an `AGENTS.md`](handbook/02-writing-agents-md.md) | When you want to tune how the assistant helps you |
 | [05 — RMBL Ed program policy](handbook/05-rmbl-ed-policy.md) | If you're in the RMBL Undergraduate Program |
 | [06 — Spec-driven development](handbook/06-spec-driven-development.md) | Advanced: bigger pipelines/packages (grad students, senior techs) |
+| [08 — Developer mode](handbook/08-developer-mode.md) | Advanced: when an agent writes most of the code |
 
 **Look-up references (not reading material):** [lab context & glossary](reference/lab-context.md) · [RMBL Data Hub tools](reference/rmbl-data-hub.md) · [a leaner Positron](reference/positron-lean-layout.md) · [the research behind our approach](reference/evidence-base.md)
 
-**Templates** (the starters above already include the ones you need): [`AGENTS.tutor.md`](templates/AGENTS.tutor.md) · [`AGENTS.starter.md`](templates/AGENTS.starter.md) · [`DECISIONS.md`](templates/DECISIONS.md) · [`PROJECT-BRIEF.md`](templates/PROJECT-BRIEF.md) · [`SPEC.md`](templates/SPEC.md)
+**Templates** (the starters above already include the ones you need): [`AGENTS.tutor.md`](templates/AGENTS.tutor.md) · [`AGENTS.starter.md`](templates/AGENTS.starter.md) · [`AGENTS.developer.md`](templates/AGENTS.developer.md) · [`DECISIONS.md`](templates/DECISIONS.md) · [`PROJECT-BRIEF.md`](templates/PROJECT-BRIEF.md) · [`SPEC.md`](templates/SPEC.md)
 
 ---
 

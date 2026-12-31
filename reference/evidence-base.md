@@ -62,6 +62,19 @@ Everything in this handbook is opinionated, but it isn't made up. This page is t
 
 ---
 
+### Agents make analysis choices, and not the same ones each time
+
+**Finding (medium confidence; preprints from economics, finance and social science).** When agents run a whole analysis, results depend on choices that a finished report may not reveal.
+
+- Cunningham et al. 2026 (3,200 runs): two identical runs of the newer model reported the same estimate 1% of the time. ([arxiv](https://arxiv.org/abs/2612.16805))
+- Miao et al. 2026: agents given different personas often reached opposing conclusions from the same data; 78% of the analyses passed majority human expert review. ([arxiv](https://arxiv.org/abs/2607.01507))
+- Liu 2026: with no set significance level, agents claimed a predictive signal in 16–44% of datasets that had none. A preset rule that counted every model tried cut this to 0–3%, but also missed more real signals. ([arxiv](https://arxiv.org/abs/2611.04070))
+- **A result pointing the other way:** Alizadeh et al. 2026 found agents' estimates stayed within the range of human teams' and varied no more than theirs. ([arxiv](https://arxiv.org/abs/2606.11456))
+
+**What this means for you.** Log decisions as they're made, count every variant, and set the test before you look. See [`08-developer-mode.md`](../handbook/08-developer-mode.md).
+
+---
+
 ## 5. Pair AI with study strategies that actually work
 
 **Finding (high confidence).** AI should *support* deep-processing strategies — explaining in your own words, comparing approaches, self-quizzing/retrieval — not replace them. These strategies have decades of evidence; passive ones (rereading, highlighting) don't.

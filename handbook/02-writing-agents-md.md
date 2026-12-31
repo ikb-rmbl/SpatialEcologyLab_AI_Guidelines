@@ -71,16 +71,18 @@ This is where you tell the assistant to behave like a mentor. The exact wording 
 - For small/foundational things (basic dplyr, plotting, indexing), nudge me to try first rather than doing it for me.
 ```
 
-You don't need all of these. Pick what fits where you are. A first-week undergrad wants the full Socratic treatment; a grad student debugging a Stan model wants context and gotchas, lighter coaching. That's the **two-mode** idea below.
+You don't need all of these. Pick what fits where you are. A first-week undergrad wants the full Socratic treatment; a grad student debugging a Stan model wants context and gotchas, lighter coaching. That's the idea behind the **modes** below.
 
 ---
 
-## Two modes: tutor and teammate
+## Three modes: tutor, teammate, and developer
 
-We ship two templates because guardrails should match your expertise (the expertise-reversal effect — what helps a novice is friction for an expert):
+We ship three templates because guardrails should match your expertise (the expertise-reversal effect — what helps a novice is friction for an expert):
 
 - **[`templates/AGENTS.tutor.md`](../templates/AGENTS.tutor.md)** — *"I'm learning this skill."* The assistant defaults to Socratic mode: asks before answering, withholds full solutions, makes you explain. Use this for any area you're still building.
 - **[`templates/AGENTS.starter.md`](../templates/AGENTS.starter.md)** — *"I own this; help me go faster."* Still requires explanation-on-request and honest verification, but lets the assistant be more direct. Use this once you've demonstrated (to yourself and your supervisor) that you understand the area.
+
+- **[`templates/AGENTS.developer.md`](../templates/AGENTS.developer.md)** — *"The agent builds; I own the decisions and the checks."* For advanced graduate students, staff and team leaders. It needs its own project setup, so read [08](08-developer-mode.md) first.
 
 **Be honest about which mode you're in.** Switching to teammate mode because tutor mode is "annoying" is exactly the cognitive-surrender slide the modes exist to prevent. Move up one area at a time, by agreement with your mentor at a weekly check-in. The four criteria are in [07](07-mentor-checkpoints.md#moving-from-tutor-to-teammate-mode).
 
