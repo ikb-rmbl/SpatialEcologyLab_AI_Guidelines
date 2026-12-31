@@ -1,0 +1,9 @@
+# Where each storage place is on YOUR computer.
+# Copy to ~/.config/rmbl-data/roots.csv and edit. All your projects share that one file, and it never goes in git.
+# Keep the names on the left; change the paths on the right. Delete places you can't reach.
+root,path
+sdp,https://rmbl-sdp.s3.us-east-2.amazonaws.com
+nas_gothic,/Volumes/CHANGE_ME
+nas_rady,/Volumes/CHANGE_ME
+gdrive,~/Library/CloudStorage/CHANGE_ME/My Drive
+onedrive,~/Library/CloudStorage/CHANGE_ME

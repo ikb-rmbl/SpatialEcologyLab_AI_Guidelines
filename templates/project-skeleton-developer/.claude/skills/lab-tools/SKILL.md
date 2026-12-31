@@ -19,6 +19,7 @@ Search in this order and stop at the first that fits:
 | Values at points or polygons | `rSDP::sdp_extract_data()`; `pysdp.extract_points()`, `extract_polygons()` | Write an extraction loop |
 | Which dates exist | `rSDP::sdp_get_dates()`; `pysdp.get_dates()` | Assume a complete series |
 | Known data problems | `rSDP::sdp_known_issues()`; `pysdp.known_issues()` | Patch bad values without checking |
+| Big data not on the SDP (drone imagery, shared products) | `data_path("<id>")` in `R/support/data_sources.R`; places are in `data/sources.csv` | Hard-code NAS, Drive or other-project paths |
 | RMBL papers and datasets | Knowledge Commons MCP: `search_rmbl`, `get_publication`, `get_dataset`, `find_related` | Cite from memory |
 | Rasters, vectors | `terra`, `sf`; Python: `rioxarray`, `geopandas` | `raster`, `sp`, `rgdal` |
 | Tables, plots | `dplyr`, `tidyr`, `ggplot2` | |

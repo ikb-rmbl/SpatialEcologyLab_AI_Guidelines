@@ -63,7 +63,7 @@ Most things in this repo are optional depending on where you are. Find yourself 
 
 **Look-up references (not reading material):** [lab context & glossary](reference/lab-context.md) · [RMBL Data Hub tools](reference/rmbl-data-hub.md) · [a leaner Positron](reference/positron-lean-layout.md) · [the research behind our approach](reference/evidence-base.md)
 
-**Templates** (the starters above already include the ones you need): [`AGENTS.tutor.md`](templates/AGENTS.tutor.md) · [`AGENTS.starter.md`](templates/AGENTS.starter.md) · [`AGENTS.developer.md`](templates/AGENTS.developer.md) · [`DECISIONS.md`](templates/DECISIONS.md) · [`PROJECT-BRIEF.md`](templates/PROJECT-BRIEF.md) · [`SPEC.md`](templates/SPEC.md)
+**Templates** (the starters above already include the ones you need): [`AGENTS.tutor.md`](templates/AGENTS.tutor.md) · [`AGENTS.starter.md`](templates/AGENTS.starter.md) · [`AGENTS.developer.md`](templates/AGENTS.developer.md) · [`DECISIONS.md`](templates/DECISIONS.md) · [`PROJECT-BRIEF.md`](templates/PROJECT-BRIEF.md) · [`SPEC.md`](templates/SPEC.md) · [data tracking](templates/data-tracking/) (where big datasets live)
 
 ---
 
