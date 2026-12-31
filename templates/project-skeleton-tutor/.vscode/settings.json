@@ -1,0 +1,15 @@
+{
+  // A quieter Positron for data analysis. RStudio ignores this file.
+  // What each line does: reference/positron-lean-layout.md in the lab guidelines repo.
+  "workbench.activityBar.location": "top",
+  "workbench.startupEditor": "none",
+  "workbench.tips.enabled": false,
+  "workbench.navigationControl.enabled": false,
+  "breadcrumbs.enabled": false,
+  "editor.minimap.enabled": false,
+  "editor.stickyScroll.enabled": false,
+  "workbench.keybindings.rstudioKeybindings": true,
+
+  // No grey "ghost text" completing your code while you're learning to write it.
+  "editor.inlineSuggest.enabled": false
+}

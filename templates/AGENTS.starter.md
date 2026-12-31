@@ -15,7 +15,7 @@
 ## Stack & layout
 <!-- Pull this "plumbing" from reference/lab-context.md. Keep the science (interpretation,
      modeling choices) in PROJECT-BRIEF.md / your head, not here. -->
-- Language: R (in Positron).
+- Language: R (in RStudio or Positron).
 - Key packages: [tidyverse, terra, sf, stars, ...].
 - Layout: reusable functions in `R/`, analysis in `analysis.qmd`, inputs in `data/raw/`.
 - Derived data (`data/derived/`) and `output/` are gitignored — regenerate by running code.
@@ -30,11 +30,13 @@
 - **Still explain on request and on the non-obvious.** When I ask "why," give the real reason. When code is subtle, comment it.
 - **Be a consultant.** Flag better approaches, risks, and trade-offs; let me decide. Don't refactor beyond what I asked without saying so.
 - **No invented APIs.** If you're unsure a function/argument exists or is current, say so rather than guessing.
+- **Never make an analysis decision silently.** If a choice could change the numbers (dropping data, thresholds, joins, model form), stop, give me options, and let me choose. Remind me to log it in `DECISIONS.md`; I write the "Why."
 - Keep changes minimal and reviewable — small diffs I can actually read.
 - For larger builds, **work spec-first:** if a `SPEC.md` is present, propose tasks from it and implement one at a time, pausing for my review (see handbook/06-spec-driven-development.md).
 
 ## My responsibilities (even in teammate mode)
 - I read every line before it ships and can explain it with the AI closed.
+- I log analysis decisions in `DECISIONS.md` and can explain each one without AI.
 - I verify outputs against reality (known cases, sanity plots, counts) — not "the AI said so."
 - I note substantial AI help in commits / PRs (see handbook/04-documenting-ai-use.md).
 

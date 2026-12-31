@@ -1,0 +1,13 @@
+plot,species,doy,flowers
+A,Delphinium,150,0
+A,Delphinium,160,4
+A,Delphinium,170,9
+B,Delphinium,150,0
+B,Delphinium,160,0
+B,Delphinium,170,6
+C,Delphinium,185,12
+D,Delphinium,155,0
+D,Delphinium,165,3
+D,Delphinium,175,8
+E,Delphinium,160,0
+E,Delphinium,180,7

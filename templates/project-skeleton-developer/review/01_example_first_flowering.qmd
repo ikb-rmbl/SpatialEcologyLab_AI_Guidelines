@@ -1,0 +1,92 @@
+---
+title: "Walkthrough: mean first-flowering day"
+subtitle: "Example. Copy this structure, then delete it."
+---
+
+<!-- A walkthrough takes a person from raw data to one reported result in about
+     10 minutes. It runs the real files from R/core; it never holds a copy of them. -->
+
+```{r}
+#| include: false
+source("R/core/first_flowering.R")
+result <- read.csv("data/raw/example_visits.csv") |>
+  drop_sparse_plots(min_visits = 3) |>
+  first_flowering() |>
+  with(mean(first_doy))
+```
+
+## The claim
+
+*Delphinium* starts flowering around **day `r round(result)`** on average, across plots visited at least three times.
+
+**Rests on:** D1. **Not checked:** whether the dropped plots sit at higher elevations.
+
+## The data
+
+One row is one visit to one plot. `doy` is day of year and `flowers` is the number of open flowers.
+
+```{r}
+#| message: false
+library(dplyr)
+visits <- read.csv("data/raw/example_visits.csv")
+count(visits, plot, name = "visits")
+```
+
+## The code
+
+These are the functions as they run, read straight from `R/core/`.
+
+```{r}
+#| file: R/core/first_flowering.R
+```
+
+## Step 1: drop plots with too few visits (D1)
+
+**Predict first:** which plots will go?
+
+```{r}
+#| code-fold: true
+#| code-summary: "Show the answer"
+kept <- drop_sparse_plots(visits, min_visits = 3)
+tibble(
+  when  = c("before", "after"),
+  plots = c(n_distinct(visits$plot), n_distinct(kept$plot)),
+  rows  = c(nrow(visits), nrow(kept))
+)
+setdiff(visits$plot, kept$plot)
+```
+
+## Step 2: find first flowering
+
+```{r}
+onset <- first_flowering(kept)
+onset
+```
+
+## Follow one plot by hand
+
+Plot B, from raw visits to the final value. The first visit with open flowers should match.
+
+```{r}
+filter(visits, plot == "B")
+filter(onset, plot == "B")
+```
+
+## What if we had chosen differently?
+
+Every variant we tried, not just the one we kept.
+
+```{r}
+bind_rows(lapply(1:3, function(m) {
+  d <- first_flowering(drop_sparse_plots(visits, min_visits = m))
+  tibble(min_visits = m, plots = nrow(d), mean_first_doy = mean(d$first_doy))
+}))
+```
+
+## Questions for the reviewer
+
+1. Plot C was visited once, on day 185. What would keeping it do to the average, and why?
+2. What would have to be true about the dropped plots for D1 to be the wrong choice?
+3. How would you notice if `doy` had been read in as a month?
+
+When you've read this and can answer the questions, settle the decisions in `DECISIONS.md`, then run `Rscript scripts/sign_review.R "Your Name"` yourself.

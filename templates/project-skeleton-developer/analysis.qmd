@@ -1,0 +1,24 @@
+---
+title: "<Project Title>"
+author: "<Your Name>"
+date: today
+---
+
+<!-- The write-up. Your words, not the agent's. Numbers come from code, never typed by hand.
+     For how each number was made, link to its walkthrough in review/. -->
+
+```{r setup}
+#| message: false
+library(dplyr)
+invisible(lapply(list.files(c("R/core", "R/support"), "\\.R$", full.names = TRUE), source))
+```
+
+# Question
+
+# Data
+
+# Findings
+
+# How AI was used
+
+<!-- See handbook/04-documenting-ai-use.md. DECISIONS.md is most of the record. -->

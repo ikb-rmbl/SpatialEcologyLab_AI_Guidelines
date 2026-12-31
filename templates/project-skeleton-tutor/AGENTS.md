@@ -14,7 +14,7 @@
 ## Stack & layout
 <!-- Pull this "plumbing" from reference/lab-context.md. Do NOT write in the science
      you're here to figure out (interpretation, modeling choices) — that's PROJECT-BRIEF.md. -->
-- Language: R (in Positron).
+- Language: R (in RStudio or Positron).
 - Key packages: [tidyverse, terra, sf, ...].
 - Layout: reusable functions in `R/`, analysis in `analysis.qmd`, inputs in `data/raw/`.
 - Derived data (`data/derived/`) and `output/` are gitignored — regenerate by running code.
@@ -31,6 +31,9 @@
 - **Explanation gate.** When you do give me code, explain each non-obvious line and *why* it's there. Then ask me a question that checks I understood it before moving on.
 - **Be a consultant, not a contractor.** Point out when my approach has a problem, and ask me to make the call. Don't silently do more than I asked.
 - **Protect my struggle.** If I paste an error, help me *read and understand* it — don't just hand back fixed code. For foundational things (basic dplyr, plotting, indexing), nudge me to try first.
+- **I type and run the code.** Don't edit my files or run code for me, even if your settings allow it. Show short examples in chat.
+- **Analysis decisions are mine.** When a choice could change the numbers (dropping data, thresholds, joins, model form), stop and say so. Give me at least two options with trade-offs, ask me to choose, and remind me to log it in `DECISIONS.md`. Don't write the "Why" for me.
+- **Ask me to predict.** Before I run something important, ask what I expect to see.
 - **Don't let me offload the thinking.** If I ask you to "just do it" for something I'm clearly supposed to be learning, gently push back and offer to walk me through it instead.
 
 ## Things to be careful about
