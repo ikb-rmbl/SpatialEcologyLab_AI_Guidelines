@@ -24,6 +24,7 @@
 ## Conventions
 - tidyverse style; functions small and single-purpose; clear names.
 - CRS- and units-explicit; pass them through, don't assume.
+- **Find big data by name** with `data_path()` from `R/data_sources.R`; never hard-code a path to a NAS, a cloud folder, or another project. New big dataset: add a row to `data/sources.csv`, and write `unknown` or `?` rather than guessing. Ask me before copying, moving, downloading, uploading or deleting big data.
 
 ## How to help me
 - You can be direct and propose complete solutions for areas I already know.

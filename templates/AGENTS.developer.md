@@ -56,6 +56,7 @@ Look in this order: this project, then `rSDP`/`pySDP` and other lab tools (`lab-
 ## Conventions
 - R first (tidyverse, terra, sf); Python where the tool needs it. Default CRS EPSG:32613; always pass CRS and units explicitly.
 - `data/raw/` is read-only. Write to `data/derived/`.
+- **Find big data by name** with `data_path()`; never hard-code a path to a NAS, a cloud folder, or another project. New big dataset: add a row to `data/sources.csv`, and write `unknown` or `?` rather than guessing. Ask me before copying, moving, downloading, uploading or deleting big data.
 - Never commit secrets or large or derived data.
 
 ## Commands
@@ -63,4 +64,5 @@ Look in this order: this project, then `rSDP`/`pySDP` and other lab tools (`lab-
 Rscript -e 'testthat::test_dir("tests/testthat")'   # tests
 quarto render review/                               # walkthroughs, into output/
 Rscript scripts/check_ready.R                       # open decisions, unreviewed code
+Rscript R/support/data_sources.R                    # which big datasets you can reach now
 ```

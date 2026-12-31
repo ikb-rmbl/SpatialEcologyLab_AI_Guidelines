@@ -38,7 +38,9 @@
 
 ## Where the big data lives
 
-<!-- e.g. "SDP COGs via rSDP, product R3D009" or "/lab_share/project_x/rasters" -->
+<!-- e.g. "SDP COGs via rSDP, product R3D009" or "Gothic NAS, drone/2026" -->
+
+Working with drone imagery or other big files that aren't on the SDP? Ask your mentor to add the lab's [data-tracking files](https://github.com/ikb-rmbl/SpatialEcologyLab_AI_Guidelines/tree/main/templates/data-tracking).
 
 ## How to reproduce this analysis
 

@@ -20,7 +20,8 @@
 | Path | Contents |
 |------|----------|
 | `R/` | Functions and scripts — the workhorses; keep them small and single-purpose |
-| `data/raw/` | Canonical input data (small files only; big data lives elsewhere — note where below) |
+| `data/raw/` | Canonical input data (small files only; big data lives elsewhere) |
+| `data/README.md`, `data/sources.csv` | What each dataset is, and where the big ones live |
 | `data/derived/` | Generated data — **gitignored**, recreate by running the code |
 | `output/` | Figures, tables, reports — **gitignored** |
 | `analysis.qmd` | Narrative analysis (use for exploratory / write-up work) |
@@ -39,7 +40,11 @@
 
 ## Where the big data lives
 
-<!-- e.g. "SDP COGs via rSDP, product R3D009"; Compute Hub for large rasters -->
+Listed in [`data/README.md`](data/README.md) and `data/sources.csv`. To see which copies you can reach right now:
+
+```bash
+Rscript R/data_sources.R
+```
 
 ## How to reproduce this
 

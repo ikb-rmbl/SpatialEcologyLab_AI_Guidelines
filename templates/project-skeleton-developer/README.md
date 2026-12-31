@@ -25,6 +25,7 @@
 | `PROJECT-BRIEF.md`, `SPEC.md` | The question; the build and how you'll know it works | You write these |
 | `analysis.qmd` | The write-up, in your words | You write this |
 | `data/README.md` | Where data came from, units, CRS, who may see it | You check this |
+| `data/sources.csv` | Where big datasets live. See what you can reach: `Rscript R/support/data_sources.R` | You check this |
 | `AGENTS.md`, `.claude/`, `.posit/` | The agent's rules, skills, and limits | Read once; change as you learn |
 | `scripts/` | `check_ready.R` (anyone), `sign_review.R` (people only) | |
 
