@@ -1,0 +1,9 @@
+{
+  "permission": {
+    "edit": "deny",
+    "notebookEdit": "deny",
+    "notebookCreate": "deny",
+    "executeCode": "deny",
+    "bash": "deny"
+  }
+}

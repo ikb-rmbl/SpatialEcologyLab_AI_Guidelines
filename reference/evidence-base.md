@@ -29,13 +29,13 @@ Everything in this handbook is opinionated, but it isn't made up. This page is t
 
 ---
 
-## 3. The single most effective fix: explain it before you accept it
+## 3. A promising fix: explain it before you accept it
 
-**Finding (high confidence in direction; effect size from a small recent study).** A scaffold that forces the learner to give a real, causal explanation of AI-generated code *before* accepting it dramatically improves later independent performance.
+**Finding (medium confidence; one small preprint).** A scaffold that forces the learner to give a real, causal explanation of AI-generated code *before* accepting it dramatically improves later independent performance.
 
-- Sankaranarayanan 2026 (L@S, N=78): on a 30-minute task with the AI switched off, students who'd used AI without any guardrail had a **77% failure rate**; students who'd had to explain AI code before merging it failed only **39%**. Repair success was 61.5% vs 23.1%. The "Explanation Gate" required a *relational* (cause-and-effect) explanation, not just a paraphrase. ([arxiv](https://arxiv.org/pdf/2602.20206))
+- Sankaranarayanan 2026 (N=78 across three groups, recruited online rather than from a class): on a 30-minute task with the AI switched off, novices who'd used AI without any guardrail had a **77% failure rate**; those who'd had to explain AI code before merging it failed only **39%**. Repair success was 61.5% vs 23.1%. The "Explanation Gate" required a *relational* (cause-and-effect) explanation, not just a paraphrase. ([arxiv](https://arxiv.org/pdf/2602.20206))
 
-**What this means for you.** This is the origin of our number-one rule: **if you can't explain it, you don't ship it.** It's not a moral stance — it's the intervention with the best evidence behind it.
+**What this means for you.** This is the origin of our number-one rule: **if you can't explain it, you don't ship it.** It's not a moral stance: it's cheap, it fits what we know about self-explanation (§5), and the early evidence is encouraging.
 
 ---
 
@@ -47,6 +47,18 @@ Everything in this handbook is opinionated, but it isn't made up. This page is t
 - Sankaranarayanan 2026: successful users "self-scaffold, treating the AI as a consultant rather than a contractor," using interrogative prompts.
 
 **What this means for you.** Prompt with questions, not just commands. Read every line. Pasting code you didn't read is the exact behavior that correlates with not learning.
+
+---
+
+### Agents raise the stakes
+
+**Finding (medium confidence; preprints, mostly web-programming tasks).** Tools that edit and run code themselves can improve the product while weakening your grasp of it.
+
+- Balepur et al. 2026 (54 students): coding-agent users did better on the first task than chatbot users but understood their own code less (d > 0.8). Copy-pasted prompts and auto-accepted edits went with lower comprehension. ([arxiv](https://arxiv.org/abs/2607.26375))
+- Shen & Tamkin 2026 (randomized, n=52, chat assistant): the AI group scored about 15 percentage points lower on a quiz, with no significant time saved. People who used AI to ask conceptual questions did better, but those subgroups were very small. ([arxiv](https://arxiv.org/abs/2601.20245))
+- Liu et al. 2026 (24 developers): people still misapplied rules stated in full in a plan they had just reviewed. ([arxiv](https://arxiv.org/abs/2612.41683))
+
+**What this means for you.** Stay in tutor mode until you've shown you own an area, and expect to *predict and explain*, not just approve. See [`07-mentor-checkpoints.md`](../handbook/07-mentor-checkpoints.md).
 
 ---
 

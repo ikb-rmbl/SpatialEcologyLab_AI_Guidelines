@@ -82,7 +82,7 @@ We ship two templates because guardrails should match your expertise (the expert
 - **[`templates/AGENTS.tutor.md`](../templates/AGENTS.tutor.md)** — *"I'm learning this skill."* The assistant defaults to Socratic mode: asks before answering, withholds full solutions, makes you explain. Use this for any area you're still building.
 - **[`templates/AGENTS.starter.md`](../templates/AGENTS.starter.md)** — *"I own this; help me go faster."* Still requires explanation-on-request and honest verification, but lets the assistant be more direct. Use this once you've demonstrated (to yourself and your supervisor) that you understand the area.
 
-**Be honest about which mode you're in.** Switching to teammate mode because tutor mode is "annoying" is exactly the cognitive-surrender slide the modes exist to prevent. Move up when you've earned it, and tell your supervisor when you do — it's a good checkpoint.
+**Be honest about which mode you're in.** Switching to teammate mode because tutor mode is "annoying" is exactly the cognitive-surrender slide the modes exist to prevent. Move up one area at a time, by agreement with your mentor at a weekly check-in. The four criteria are in [07](07-mentor-checkpoints.md#moving-from-tutor-to-teammate-mode).
 
 You can even scope modes by topic, e.g. "Socratic for stats and modeling; direct for boilerplate plotting I've done a hundred times."
 
@@ -116,6 +116,11 @@ You can even scope modes by topic, e.g. "Socratic for stats and modeling; direct
 
 ## A note on what `AGENTS.md` *can't* do
 
-The file sets defaults; it doesn't enforce them. The assistant will sometimes ignore it, and you can always override it in chat. So `AGENTS.md` is a **support**, not a guarantee. The actual guarantee is you — the work patterns in [`03-working-with-the-assistant.md`](03-working-with-the-assistant.md) are what keep you honest when the file isn't watching.
+The file sets defaults; it doesn't enforce them. The assistant will sometimes ignore it, and you can always override it in chat. So `AGENTS.md` is a **support**, not a guarantee. Two things back it up:
+
+- **Settings.** The tutor skeleton includes settings that stop Posit Assistant and Claude Code from editing files or running code. In Posit Assistant, both `AGENTS.md` and these settings load only after you choose to **trust** the project folder.
+- **People.** The [weekly explain-back](07-mentor-checkpoints.md) checks what no file can: whether you understood.
+
+The rest is you — the work patterns in [`03-working-with-the-assistant.md`](03-working-with-the-assistant.md) are what keep you honest when the file isn't watching.
 
 > Think of `AGENTS.md` as setting the table for good habits. You still have to eat the vegetables.

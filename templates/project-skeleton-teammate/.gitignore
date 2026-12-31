@@ -13,7 +13,7 @@ aws.credentials
 .Rhistory
 .RData
 .Ruserdata
-*.Rproj          # remove this line if you want to track the .Rproj file
+# (project.Rproj is NOT ignored — it opens the project in RStudio)
 
 # renv: track the lockfile, ignore the installed library
 renv/library/
@@ -37,7 +37,9 @@ output/*
 *.parquet
 *.nc
 *.zip
-*.RDS         # comment out if you intentionally version small .RDS artifacts
+# Remove the next two lines if you intentionally version small .rds files
+*.RDS
+*.rds
 
 # Keep canonical small inputs by un-ignoring them explicitly, e.g.:
 # !data/raw/site_list.csv

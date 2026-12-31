@@ -26,13 +26,16 @@
 | `analysis.qmd` | Narrative analysis (use for exploratory / write-up work) |
 | `SPEC.md` | Design one substantial build before the assistant implements it (delete if unused) |
 | `AGENTS.md` | Instructions for the AI assistant — **teammate mode** (direct; spec-first for big builds) |
+| `DECISIONS.md` | Choices that affect your results, and why you made them. Bring it to your weekly check-in |
+| `project.Rproj` | Double-click to open the project in RStudio (in Positron, open the folder) |
 | `PROJECT-BRIEF.md` | What this project is, and what context the AI gets vs. what you keep |
 
 ## How you work here
 
 1. Fill in `PROJECT-BRIEF.md` (whole-project context, plumbing vs. thinking).
 2. For anything bigger than a quick script, **write `SPEC.md` first** and have the assistant implement against it, one reviewed task at a time. For small/exploratory work, use `analysis.qmd` and just prompt.
-3. Teammate mode still means: you read every line, verify against reality, and can explain it all with the AI closed.
+3. Log choices that could change your results in `DECISIONS.md`, and explain them at your weekly check-in.
+4. Teammate mode still means: you read every line, verify against reality, and can explain it all with the AI closed.
 
 ## Where the big data lives
 

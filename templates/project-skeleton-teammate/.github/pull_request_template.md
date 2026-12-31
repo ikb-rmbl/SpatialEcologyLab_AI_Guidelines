@@ -17,5 +17,10 @@
      a useful flag, not a confession. Disclosure is never penalized; hiding it is. -->
 
 
+## Which decisions does this rest on?
+<!-- List the entries from DECISIONS.md (e.g. D3, D5). Flag any still marked
+     "not yet" under "Explained without AI". Don't report results that depend on them. -->
+
+
 ## Can you explain every line here with the AI closed?
 <!-- [ ] Yes  /  [ ] Mostly, except: ___  (flag what to review together) -->

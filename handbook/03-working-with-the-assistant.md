@@ -6,6 +6,10 @@ This is the practical core of the handbook: the actual moves you make, day to da
 
 ---
 
+> **First summer? You type and run the code.** We strongly discourage agentic tools such as Claude Code, which edit files and run code themselves, until you and your mentor agree you're ready. See [07](07-mentor-checkpoints.md#agentic-coding-tools).
+
+---
+
 ## The four patterns
 
 Build these four habits and you've got it.
@@ -36,7 +40,7 @@ This does three things: it forces *you* to do the thinking, it gives the assista
 
 **Before any AI-generated code enters your project, explain it — out loud or in a comment — in terms of cause and effect. Not "it filters the data" but "it drops rows where `quality < 3` *because* those are flagged sensor errors that would bias the mean upward."**
 
-This is the rule with the strongest evidence in the whole handbook. In a controlled study, students who had to explain AI code before accepting it failed a later AI-off task **half as often** as those who didn't (39% vs 77%). The explanation is what converts borrowed code into your own understanding.
+In one controlled study, novices who had to explain AI code before accepting it failed a later AI-off task **about half as often** as those who didn't (39% vs 77%). It's a single, small study, but it fits what we see in the lab. The explanation is what converts borrowed code into your own understanding.
 
 Operationally:
 - Read every line the assistant wrote.
@@ -44,6 +48,8 @@ Operationally:
 - If you still can't explain it after that, it does not go in. Flag it, ask a human, or learn the underlying concept first.
 
 > **The shipping bar, restated:** could you defend this code to a labmate, with the AI closed? If no, it's not done.
+
+**The gate covers decisions, not just code.** You can understand every line of a filter and still not know why the cutoff is 3. When a choice could change your numbers, stop, compare at least two options, choose one yourself, and write it in `DECISIONS.md`. "The assistant suggested it" is where an idea came from, not a reason.
 
 ### Pattern 4 — Verify against reality
 
@@ -128,5 +134,6 @@ Once a week, ask yourself honestly:
 - When the assistant suggests something, can I tell whether it's *right*?
 - Have I caught the assistant being wrong recently? (If never — am I actually checking?)
 - Could I reproduce my last analysis with the AI turned off?
+- Can I give my own reason for every entry in `DECISIONS.md`?
 
 If those are trending "yes," you're using the assistant exactly as intended.

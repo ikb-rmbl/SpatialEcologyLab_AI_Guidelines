@@ -1,6 +1,6 @@
 # 06 — Spec-Driven Development (for bigger projects)
 
-> **Who this is for.** Senior technicians, graduate students, and anyone tackling a genuinely *complex*, multi-step build — a reproducible pipeline, an analysis package, a multi-stage modeling workflow. If you're in your first weeks and still building fundamentals, skip this for now: at that stage you learn most by doing the small pieces by hand ([00](00-start-here.md), [03](03-working-with-the-assistant.md)). Specs manage **complexity**, not learning — come back when complexity is your bottleneck.
+> **Who this is for.** Senior technicians, graduate students, and anyone tackling a genuinely *complex*, multi-step build — a reproducible pipeline, an analysis package, a multi-stage modeling workflow. You should also have moved to teammate mode for this kind of work ([07](07-mentor-checkpoints.md)). If you're in your first weeks and still building fundamentals, skip this for now: at that stage you learn most by doing the small pieces by hand ([00](00-start-here.md), [03](03-working-with-the-assistant.md)). Specs manage **complexity**, not learning — come back when complexity is your bottleneck.
 
 When a project gets big, the failure mode isn't "I don't understand this line." It's **drift**: you prompt the assistant ad hoc, it makes a hundred local decisions you didn't quite track, and three days in you have a sprawl of code that sort-of works and that nobody — including you — fully holds in their head. That's cognitive surrender at the *project* scale, and it's exactly what spec-driven development prevents.
 
@@ -67,6 +67,10 @@ Not every task needs one. A useful heuristic ([Addy Osmani](https://addyosmani.c
 | You'll know the right answer when you see it | "Right" depends on requirements you need to pin down |
 | One sitting, one chat | Spans days, multiple sessions, maybe multiple people |
 | Throwaway exploration | Something that has to be reproducible and maintained |
+
+---
+
+> **Predict, don't just approve.** Reading a plan and nodding isn't understanding it. In a [24-person study](https://arxiv.org/abs/2612.41683), developers still misapplied rules that were stated in full in the plan they had reviewed. Before you run each task, predict its result for one specific case, then compare. Log choices that affect your results in `DECISIONS.md`.
 
 ---
 
